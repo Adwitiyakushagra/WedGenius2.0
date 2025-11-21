@@ -1,0 +1,10 @@
+*{box-sizing:border-box}body{font-family:Inter, Georgia, serif;margin:0;background:#f8f3eb;color:#33281f;line-height:1.5}
+.site-header{display:flex;align-items:center;justify-content:space-between;padding:18px 6%;background:rgba(255,255,255,0.9);border-bottom:1px solid #e9dfd3;position:sticky;top:0;backdrop-filter:blur(4px)}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:56px;height:56px;border-radius:8px;object-fit:contain}.brand-text .name{font-weight:700;color:#4a2e1a}.brand-text .tag{font-size:13px;color:#7b6f66}
+.nav a{margin-left:18px;text-decoration:none;color:#4a2e1a;font-weight:500}.nav .cta{background:#4a2e1a;color:#fff;padding:8px 12px;border-radius:8px}
+.hero{display:flex;gap:36px;align-items:center;padding:56px 6%}.hero-content{flex:1}.hero-image{flex:1;display:flex;justify-content:center}.hero-image img{max-width:100%;border-radius:12px;box-shadow:0 14px 30px rgba(50,30,10,0.08)}.lead{color:#6f5f52;font-size:18px;margin-top:8px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;text-decoration:none;border:0;cursor:pointer;font-weight:600}.btn.primary{background:#4a2e1a;color:#fff}.btn.ghost{background:transparent;border:1px solid #e6ddd2;color:#4a2e1a}
+.features{list-style:none;padding:0;margin-top:16px;display:flex;gap:12px;color:#6f5f52}.card-section{padding:42px 6%}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:18px}.card{background:#fff;padding:18px;border-radius:12px;border:1px solid #e9dfd3}
+.simple-section{padding:30px 6%}.steps{max-width:760px;margin:16px auto}.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:12px}
+.form-card input,.form-card textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6ddd2;margin-top:8px}.form-actions{display:flex;gap:8px;margin-top:12px}.small.muted{color:#7b6f66;font-size:13px}.site-footer{text-align:center;padding:20px;color:#7b6f66;border-top:1px solid #efe5db;margin-top:30px}
+@media(max-width:900px){.hero{flex-direction:column;padding:28px 6%}.nav a{display:none}}

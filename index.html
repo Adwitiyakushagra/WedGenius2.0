@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WedGenius — Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img src="logo.png" alt="WedGenius logo" class="logo">
+      <div class="brand-text">
+        <div class="name">WedGenius</div>
+        <div class="tag">From Yes to “I Do” — Crafted With Timeless Luxury.</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="#services">Services</a>
+      <a href="#how">How it Works</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact" class="cta">Book a Demo</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h1>From Yes to “I Do”</h1>
+        <p class="lead">AI-powered, luxury-first wedding planning — crafted with timeless elegance and white-glove precision.</p>
+        <div class="hero-ctas">
+          <a class="btn primary" href="#booking">Request a Demo</a>
+          <a class="btn ghost" href="#services">View Services</a>
+        </div>
+        <ul class="features">
+          <li>AI-Powered Curation</li>
+          <li>End-to-End Planning</li>
+          <li>Luxury Styling & Execution</li>
+        </ul>
+      </div>
+      <div class="hero-image">
+        <img src="hero.png" alt="Luxury flat lay" />
+      </div>
+    </section>
+
+    <section id="services" class="card-section">
+      <h2>Our Services</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Concept & Design</h3>
+          <p>Moodboards, palettes, and bespoke styling tailored to your story.</p>
+        </div>
+        <div class="card">
+          <h3>Vendor Curation</h3>
+          <p>Handpicked premium vendors to match your aesthetic & budget.</p>
+        </div>
+        <div class="card">
+          <h3>Full Coordination</h3>
+          <p>Timelines, contracts, and on-the-day management for a flawless wedding.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="simple-section">
+      <h2>How It Works</h2>
+      <ol class="steps">
+        <li><strong>Tell Us Your Vision</strong> — Style, date, guest size, and must-haves.</li>
+        <li><strong>We Curate</strong> — AI-assisted moodboards, vendors, and budgets.</li>
+        <li><strong>We Execute</strong> — From rehearsal to send-off, we manage every detail.</li>
+      </ol>
+    </section>
+
+    <section id="gallery" class="card-section">
+      <h2>Gallery</h2>
+      <div class="gallery-grid">
+        <img src="hero.png" alt="example image">
+        <img src="hero.png" alt="example image">
+        <img src="hero.png" alt="example image">
+      </div>
+    </section>
+
+    <section id="contact" class="card-section">
+      <h2>Book a Demo</h2>
+      <form id="booking" class="card form-card">
+        <label>Full name<input name="name" required></label>
+        <label>Email<input name="email" type="email" required></label>
+        <label>Event date<input name="date" type="date"></label>
+        <label>Notes<textarea name="notes" rows="4"></textarea></label>
+        <div class="form-actions">
+          <button class="btn primary" type="submit">Request Demo</button>
+          <button class="btn ghost" type="button" id="clear">Clear</button>
+        </div>
+        <p id="form-msg" class="small muted"></p>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div>© 2025 WedGenius — Crafted With Timeless Luxury.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
